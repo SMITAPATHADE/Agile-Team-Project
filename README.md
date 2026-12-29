@@ -2,7 +2,6 @@
 Mini Project for Agile practical
 ## Project Description
 This is a mini project developed as part of the agile processes practical
-
 ## Project Objective
 To understand agile methodology and learn team collaboration using github.
 ## Team Members
@@ -11,7 +10,6 @@ To understand agile methodology and learn team collaboration using github.
 3.student3
 4.student4
 5.student5
-
 ## Project Domain
 web Application
 ## Technologies Used
